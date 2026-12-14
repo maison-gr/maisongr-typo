@@ -6,6 +6,12 @@ Toutes les modifications notables de `maisongr-typo`. Le format suit [Keep a Cha
 
 ## [Non publié]
 
+## [1.0.6] - 2026-12-13
+
+### Modifié
+
+- Le titulaire du droit d’auteur et l’auteur s’appellent « Maison GR », sans « Inc. », tant que l’entreprise n’est pas constituée en société.
+
 ## [1.0.5] - 2026-11-26
 
 ### Ajouté

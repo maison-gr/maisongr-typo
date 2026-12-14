@@ -6,6 +6,12 @@ All notable changes to `maisongr-typo`. The format follows [Keep a Changelog](ht
 
 ## [Unreleased]
 
+## [1.0.6] - 2026-12-13
+
+### Changed
+
+- The copyright holder and author are named "Maison GR", without "Inc.", until the company is incorporated.
+
 ## [1.0.5] - 2026-11-26
 
 ### Added
