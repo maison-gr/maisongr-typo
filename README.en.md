@@ -185,7 +185,7 @@ It fails the build on new copy that breaks the rules, and the report says where 
 
 ```yaml
 - uses: actions/checkout@v5
-- uses: maison-gr/maisongr-typo@v1.0.5
+- uses: maison-gr/maisongr-typo@v1.0.6
   with:
     paths: content/ locales/fr.json src/lib/translations
     # locale: fr-FR · narrow: true · code: true · keep: "Toqué!" · only-key: fr · command: fix
@@ -198,7 +198,7 @@ The action runs the npm version it was tagged with (`version` to choose another)
 ```yaml
 repos:
   - repo: https://github.com/maison-gr/maisongr-typo
-    rev: v1.0.5
+    rev: v1.0.6
     hooks:
       - id: maisongr-typo        # or maisongr-typo-fix, which fixes the files
         # files: ^content/      # your French content, if its paths don't say fr

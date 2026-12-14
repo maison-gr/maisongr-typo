@@ -185,7 +185,7 @@ La compilation échoue sur un nouveau texte qui enfreint les règles, et le rapp
 
 ```yaml
 - uses: actions/checkout@v5
-- uses: maison-gr/maisongr-typo@v1.0.5
+- uses: maison-gr/maisongr-typo@v1.0.6
   with:
     paths: content/ locales/fr.json src/lib/translations
     # locale: fr-FR · narrow: true · code: true · keep: "Toqué!" · only-key: fr · command: fix
@@ -198,7 +198,7 @@ L’action lance la version npm de son étiquette (`version` pour en choisir une
 ```yaml
 repos:
   - repo: https://github.com/maison-gr/maisongr-typo
-    rev: v1.0.5
+    rev: v1.0.6
     hooks:
       - id: maisongr-typo        # ou maisongr-typo-fix, qui corrige les fichiers
         # files: ^contenu/      # vos textes français, si leurs chemins ne disent pas fr
