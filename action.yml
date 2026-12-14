@@ -1,6 +1,6 @@
 name: maisongr-typo
 description: Check French typography (Québec's OQLF rules, or France's) in text, Markdown, HTML, translation files and code.
-author: Maison GR Inc.
+author: Maison GR
 branding:
   icon: type
   color: red

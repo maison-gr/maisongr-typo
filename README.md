@@ -247,4 +247,4 @@ Du logiciel libre de [Maison GR](https://www.maisongr.com), un studio de logicie
 
 ## Licence
 
-MIT, © Maison GR Inc. Les règles citent la Banque de dépannage linguistique de l’OQLF; ses pages font autorité, et ce paquet n’est pas affilié à l’OQLF.
+MIT, © Maison GR. Les règles citent la Banque de dépannage linguistique de l’OQLF; ses pages font autorité, et ce paquet n’est pas affilié à l’OQLF.

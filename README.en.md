@@ -247,4 +247,4 @@ Open source from [Maison GR](https://www.maisongr.com), a software studio in Qu�
 
 ## License
 
-MIT, © Maison GR Inc. The rules cite the OQLF's Banque de dépannage linguistique; its pages are the authority, and this package is not affiliated with the OQLF.
+MIT, © Maison GR. The rules cite the OQLF's Banque de dépannage linguistique; its pages are the authority, and this package is not affiliated with the OQLF.
